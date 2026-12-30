@@ -1,0 +1,25 @@
+{
+  "slug": "llm7-deepseek41-<REDACTED>",
+  "base": "https://api.llm7.io/v1",
+  "model": "deepseek-v4.1-flash",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:53:51.068Z",
+  "stages": {
+    "chat": {
+      "status": 401,
+      "latencyMs": 244,
+      "isSSE": false,
+      "done": false,
+      "finish": null,
+      "content": "",
+      "reasoningChars": 0,
+      "usage": null,
+      "errors": [],
+      "error": null,
+      "firstLine": ""
+    }
+  },
+  "finishedAt": "2026-12-28T06:53:51.313Z",
+  "updatedAt": "2026-12-28T06:53:51.313Z"
+}

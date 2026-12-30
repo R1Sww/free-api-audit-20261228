@@ -1,0 +1,16 @@
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"role":"assistant","content":""},"logprobs":null,"finish_reason":null}],"prompt_token_ids":null,"prompt_text":null}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"reasoning":"We"},"logprobs":null,"finish_reason":null,"token_ids":null}]}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"reasoning":" need answer exactly P"},"logprobs":null,"finish_reason":null,"token_ids":null}]}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"reasoning":"ONG nothing"},"logprobs":null,"finish_reason":null,"token_ids":null}]}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"reasoning":" else. Need comply"},"logprobs":null,"finish_reason":null,"token_ids":null}]}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[{"index":0,"delta":{"content":"PONG","reasoning":"."},"logprobs":null,"finish_reason":"stop","stop_reason":null,"token_ids":null}]}
+
+data: {"id":"chatcmpl-bbb49869-d997-4338-9e48-02d5759f2e8e","object":"chat.completion.chunk","created":1798440602,"model":"deepseek-v4.1-flash","choices":[],"usage":{"prompt_tokens":39,"total_tokens":55,"completion_tokens":16,"prompt_tokens_details":{"cached_tokens":0,"created_cache_tokens":0},"completion_tokens_details":{"reasoning_tokens":12},"cost":0.0},"system_fingerprint":"vllm-0.31.1rc1.dev1+g42ba204c9-dp8-ep-3e69cd4b"}
+
+data: [DONE]
+

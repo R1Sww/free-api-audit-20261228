@@ -1,0 +1,12 @@
+HTTP/1.1 429 Too Many Requests
+Date: Mon, 28 Dec 2026 06:53:59 GMT
+Content-Type: application/json
+Content-Length: 270
+Connection: keep-alive
+Cf-Placement: remote-IAD
+Retry-After: 4076
+server-timing: gateway;dur=0, total;dur=0
+x-opencode-log-id: 01a2bb6d-67c1-728b-a51a-122e3a03cc68
+Server: cloudflare
+CF-RAY: a70ea6ab8b50d296-FRA
+

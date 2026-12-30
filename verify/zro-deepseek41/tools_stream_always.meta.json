@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-28T06:50:05.414Z",
+  "status": 200,
+  "headers": {
+    "cf-ray": "a70ea0ee58fece9d-FRA",
+    "content-type": "text/event-stream",
+    "date": "Mon, 28 Dec 2026 06:50:04 GMT",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "via": "1.1 Caddy"
+  },
+  "latencyMs": 695,
+  "error": null
+}

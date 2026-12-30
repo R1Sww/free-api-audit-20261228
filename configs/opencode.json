@@ -1,0 +1,78 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ofm-local/nemotron-3.5-super-vl-free",
+  "providers": {
+    "ofm-local": {
+      "name": "OFM local free lane (Our Free Model standalone, $0, no upstream key)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:18900/v1",
+        "apiKey": "{env:OFM_FORWARD_KEY}"
+      },
+      "models": {
+        "nemotron-3.5-super-vl-free": {
+          "name": "Nemotron 3.5 Super VL Free (1M real context)",
+          "modelID": "nemotron-3.5-super-vl-free",
+          "cost": {
+            "input": 0,
+            "output": 0
+          },
+          "limit": {
+            "context": 1000000,
+            "input": 1000000,
+            "output": 32000
+          }
+        },
+        "deepseek-v4.1-flash-free": {
+          "name": "DeepSeek V4.1 Flash 1214 Free (200K)",
+          "modelID": "deepseek-v4.1-flash-free",
+          "cost": {
+            "input": 0,
+            "output": 0
+          },
+          "limit": {
+            "context": 200000,
+            "input": 200000,
+            "output": 32000
+          }
+        },
+        "glm-5.3-flash-free": {
+          "name": "GLM 5.3 Flash Free (200K)",
+          "modelID": "glm-5.3-flash-free",
+          "cost": {
+            "input": 0,
+            "output": 0
+          },
+          "limit": {
+            "context": 200000,
+            "input": 200000,
+            "output": 32000
+          }
+        }
+      }
+    },
+    "zro": {
+      "name": "Zro / MoonMath (NEAR: Free plan is capped at 256K real context)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://zro.moonmath.ai/v1",
+        "apiKey": "{env:ZRO_API_KEY}"
+      },
+      "models": {
+        "deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash (Zro Free plan: 256K real limit, not 1M)",
+          "modelID": "deepseek-v4.1-flash",
+          "cost": {
+            "input": 0,
+            "output": 0
+          },
+          "limit": {
+            "context": 256000,
+            "input": 256000,
+            "output": 64000
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "ofm-deepseek-1214",
+  "base": "http://127.0.0.1:18900/v1",
+  "model": "deepseek-v4.1-flash-free",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:57:18.663Z",
+  "stages": {
+    "tools": {
+      "status": 200,
+      "nonstreamOk": true,
+      "ok": true,
+      "toolCalls": [
+        {
+          "id": "call_02dc19b1f7d54b50af8ba7e3",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": "{\"city\": \"Paris\"}"
+          }
+        }
+      ],
+      "finish": "tool_calls",
+      "stream": {
+        "status": 200,
+        "ok": true,
+        "toolCalls": [
+          {
+            "id": "call_c339e9c8dbb34d858536e593",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\": \"Paris\"}"
+            }
+          }
+        ],
+        "finish": "tool_calls",
+        "done": true,
+        "errors": [],
+        "error": null,
+        "latencyMs": 2612
+      },
+      "contentPreview": "\"\"",
+      "streamFallback": false,
+      "streamErrors": [],
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-28T06:57:25.443Z",
+  "updatedAt": "2026-12-28T06:57:25.443Z"
+}

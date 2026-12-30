@@ -1,0 +1,1 @@
+{"model":"nemotron-3.5-super-vl-free","messages":[{"role":"user","content":"Reply with exactly PONG"}],"stream":true,"max_tokens":32}

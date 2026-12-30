@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-28T06:59:36.786Z",
+  "headers": {
+    "content-length": "268",
+    "content-type": "application/json",
+    "date": "Mon, 28 Dec 2026 06:59:36 GMT",
+    "x-should-retry": "false"
+  },
+  "targetTokensApprox": 1015000,
+  "chars": 3449997,
+  "status": 400,
+  "latencyMs": 3310,
+  "found": false,
+  "done": null,
+  "content": "\"\"",
+  "reasoningPreview": "",
+  "errorPreview": "{\"error\":{\"message\":\"Upstream request failed: [400] This model's maximum context length is 1000000 tokens. However, your messages resulted in 1013995 tokens. Please reduce the length of the messages.\",\"type\":\"invalid_request_error\",\"code\":\"CLIENT_ERROR\",\"param\":null}}",
+  "usage": null
+}

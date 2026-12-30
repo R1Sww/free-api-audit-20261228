@@ -1,0 +1,6 @@
+at=2026-12-28T06:55:25.709Z
+status=429
+model=nemotron-3.5-super-vl-free
+headers={"cf-placement":"remote-IAD","cf-ray":"a70ea8c33dfea109-FRA","content-type":"application/json","date":"Mon, 28 Dec 2026 06:55:24 GMT","retry-after":"4084","server":"cloudflare","server-timing":"gateway;dur=0, total;dur=0","x-opencode-log-id":"01a2bb6e-b69e-7562-a989-bf46451777e0"}
+
+{"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"}}

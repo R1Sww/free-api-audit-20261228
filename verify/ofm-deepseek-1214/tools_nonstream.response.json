@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-28T06:57:22.830Z",
+  "status": 200,
+  "body": {
+    "id": "chatcmpl-f4a1b33f83c87bbf",
+    "object": "chat.completion",
+    "created": 1798441038,
+    "model": "deepseek-v4.1-flash-free",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_02dc19b1f7d54b50af8ba7e3",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\": \"Paris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4090,
+      "completion_tokens": 119,
+      "total_tokens": 4209,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 74
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"error":{"message":"A valid gateway Bearer key is required. Send the virtual key as 'Authorization: Bearer <key>'.","type":"authentication_error","param":null,"code":"invalid_key"}}

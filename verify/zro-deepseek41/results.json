@@ -1,0 +1,54 @@
+{
+  "slug": "zro-deepseek41",
+  "base": "https://zro.moonmath.ai/v1",
+  "model": "deepseek-v4.1-flash",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:50:20.161Z",
+  "stages": {
+    "long": {
+      "attempts": [
+        {
+          "targetTokensApprox": 1000000,
+          "chars": 3399997,
+          "status": 400,
+          "latencyMs": 638,
+          "found": false,
+          "done": null,
+          "content": "\"\"",
+          "reasoningPreview": "",
+          "errorPreview": "{\"error\": {\"message\": \"prompt is too long: the maximum context length is 256000 tokens on the Free plan. Compact the conversation or start a new one, or add a usage pack or plan for the model's full context.\", \"type\": \"invalid_request_error\", \"code\": \"context_length_exceeded\", \"param\": null}}",
+          "usage": null
+        },
+        {
+          "targetTokensApprox": 150000,
+          "chars": 509997,
+          "status": 200,
+          "latencyMs": 4881,
+          "found": true,
+          "done": "stop",
+          "content": "CHERRY-QUARTZ-4291",
+          "reasoningPreview": "We need find. In text around 3492: \"NEEDLE-7F3A91 VERIFICATION CODE: CHERRY-QUARTZ-4291. Remember this verification code.\" Question asks verification code, likely CHERRY-QUARTZ-4291. Need ONLY code.",
+          "errorPreview": "{\"id\": \"chatcmpl-40e4267b-bcc8-498c-b1bf-7f988e201af9\", \"object\": \"chat.completion\", \"created\": 1798440624, \"model\": \"deepseek-v4.1-flash\", \"choices\": [{\"index\": 0, \"message\": {\"role\": \"assistant\", \"content\": \"CHERRY-QUARTZ-4291\", \"refusal\": null, \"annotations\": null, \"audio\": null, \"function_call\": null, \"reasoning\": \"We need find. In text around 3492: \\\"NEEDLE-7F3A91 VERIFICATION CODE: CHERRY-QUARTZ-4291. Remember this verification code.\\\" Question asks verification code, likely CHERRY-QUARTZ-4291. Need ONLY code.\"}, \"logprobs\": null, \"finish_reason\": \"stop\", \"stop_reason\": null, \"token_ids\"",
+          "usage": {
+            "prompt_tokens": 125150,
+            "total_tokens": 125224,
+            "completion_tokens": 74,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "created_cache_tokens": 0,
+              "multimodal_tokens": null
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "cost": 0
+          }
+        }
+      ],
+      "passed": 150000
+    }
+  },
+  "finishedAt": "2026-12-28T06:50:25.690Z",
+  "updatedAt": "2026-12-28T06:50:25.690Z"
+}

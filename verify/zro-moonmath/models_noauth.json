@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-28T06:49:58.095Z",
+  "status": 401,
+  "headers": {
+    "cf-ray": "a70ea0c47c58c5cf-FRA",
+    "content-length": "116",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Mon, 28 Dec 2026 06:49:57 GMT",
+    "server": "cloudflare",
+    "via": "1.1 Caddy"
+  },
+  "body": {
+    "error": {
+      "message": "Invalid API key.",
+      "type": "authentication_error",
+      "code": "invalid_api_key",
+      "param": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-28T06:57:20.635Z",
+  "status": 200,
+  "body": {
+    "id": "chatcmpl-5dd8278b04d18e41",
+    "object": "chat.completion",
+    "created": 1798441038,
+    "model": "nemotron-3.5-super-vl-free",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call-f86da31c-a5e9-4f2b-8200-1b08af566487",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\":\"Paris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4627,
+      "completion_tokens": 35,
+      "total_tokens": 4662,
+      "prompt_tokens_details": {
+        "cached_tokens": 4336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

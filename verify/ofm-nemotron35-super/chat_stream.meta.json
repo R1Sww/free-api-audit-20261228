@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-28T06:48:32.277Z",
+  "status": 200,
+  "headers": {
+    "content-type": "text/event-stream; charset=utf-8",
+    "date": "Mon, 28 Dec 2026 06:48:32 GMT",
+    "transfer-encoding": "chunked"
+  },
+  "latencyMs": 1484,
+  "error": null,
+  "request": {
+    "model": "nemotron-3.5-super-vl-free",
+    "stream": true,
+    "prompt": "Reply with exactly PONG and nothing else.",
+    "max_tokens": 1024,
+    "reasoning_effort": "disabled"
+  }
+}

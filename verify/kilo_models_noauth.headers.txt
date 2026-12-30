@@ -1,0 +1,9 @@
+HTTP/1.1 403 Forbidden
+Cache-Control: private, no-store, max-age=0
+Content-Type: text/plain; charset=utf-8
+Server: Vercel
+X-Vercel-Id: arn1::x4s7t-1798440831177-a029d597c7d3
+X-Vercel-Mitigated: deny
+Date: Mon, 28 Dec 2026 06:53:51 GMT
+Content-Length: 59
+

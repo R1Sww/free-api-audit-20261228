@@ -1,0 +1,51 @@
+{
+  "slug": "ofm-nemotron35-super",
+  "base": "http://127.0.0.1:18900/v1",
+  "model": "nemotron-3.5-super-vl-free",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:57:18.660Z",
+  "stages": {
+    "tools": {
+      "status": 200,
+      "nonstreamOk": true,
+      "ok": true,
+      "toolCalls": [
+        {
+          "id": "call-f86da31c-a5e9-4f2b-8200-1b08af566487",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": "{\"city\":\"Paris\"}"
+          }
+        }
+      ],
+      "finish": "tool_calls",
+      "stream": {
+        "status": 200,
+        "ok": true,
+        "toolCalls": [
+          {
+            "id": "call-d8842d0d-7220-4d04-94a7-ddf4c7d7289b",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\":\"Paris\"}"
+            }
+          }
+        ],
+        "finish": "tool_calls",
+        "done": true,
+        "errors": [],
+        "error": null,
+        "latencyMs": 1262
+      },
+      "contentPreview": "\"\"",
+      "streamFallback": false,
+      "streamErrors": [],
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-28T06:57:21.898Z",
+  "updatedAt": "2026-12-28T06:57:21.898Z"
+}

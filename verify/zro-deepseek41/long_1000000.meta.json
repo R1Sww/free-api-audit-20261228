@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-28T06:50:20.806Z",
+  "headers": {
+    "cf-ray": "a70ea1502f1ddb12-FRA",
+    "content-length": "293",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Mon, 28 Dec 2026 06:50:19 GMT",
+    "server": "cloudflare",
+    "via": "1.1 Caddy"
+  },
+  "targetTokensApprox": 1000000,
+  "chars": 3399997,
+  "status": 400,
+  "latencyMs": 638,
+  "found": false,
+  "done": null,
+  "content": "\"\"",
+  "reasoningPreview": "",
+  "errorPreview": "{\"error\": {\"message\": \"prompt is too long: the maximum context length is 256000 tokens on the Free plan. Compact the conversation or start a new one, or add a usage pack or plan for the model's full context.\", \"type\": \"invalid_request_error\", \"code\": \"context_length_exceeded\", \"param\": null}}",
+  "usage": null
+}

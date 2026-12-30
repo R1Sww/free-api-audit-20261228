@@ -1,0 +1,46 @@
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"The"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" user asks for weather in Paris and says"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" I must call the get_weather tool. The"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" available tools include mcp_e33637"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"ee6376 which is \"Get current weather for a"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" city\" — that's the get_weather tool. However"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":", the system prompt says: \"Do not call `"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"edit`, `glob`, `grep`, `patch`,"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" `question`, `read`, `shell`, `skill"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"`, `subagent`, `todowrite`, `we"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"bfetch`, `websearch`, `write` in this"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" session. Use the other tools declared for"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" this request.\"\n\nThe mcp_e336"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"37ee6376 tool is not in that prohibited"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" list, so I can call it. Let me call it"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"."},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"call_c339e9c8dbb34d858536e593","type":"function","function":{"name":"get_weather","arguments":""}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\"city\": \"Paris"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"\"}"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[],"usage":{"prompt_tokens":4090,"completion_tokens":192,"total_tokens":4282,"prompt_tokens_details":{"cached_tokens":3840},"completion_tokens_details":{"reasoning_tokens":147}}}
+
+data: {"id":"chatcmpl-c341e95e4d4fb954","object":"chat.completion.chunk","created":1798441042,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: [DONE]
+

@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-28T06:50:04.717Z",
+  "status": 200,
+  "body": {
+    "id": "chatcmpl-24c813f3-b833-449e-ab2b-559926767467",
+    "object": "chat.completion",
+    "created": 1798440603,
+    "model": "deepseek-v4.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-b46f2f8e3120c177",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\": \"Paris\"}"
+              }
+            }
+          ],
+          "reasoning": "The user wants me to call the get_weather tool for Paris. Let me do that. However, I should note the tool is defined but I don't have a real implementation... but the instruction says to call it. Let me call it."
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.31.1rc1.dev1+g42ba204c9-dp8-ep-3e69cd4b",
+    "usage": {
+      "prompt_tokens": 314,
+      "total_tokens": 404,
+      "completion_tokens": 90,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      },
+      "cost": 0
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  }
+}

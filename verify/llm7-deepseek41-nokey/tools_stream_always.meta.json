@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-28T06:50:36.099Z",
+  "status": 401,
+  "headers": {
+    "cf-ray": "a70ea1b1ef60100d-FRA",
+    "content-length": "108",
+    "content-type": "application/json",
+    "date": "Mon, 28 Dec 2026 06:50:35 GMT",
+    "server": "cloudflare",
+    "x-request-id": "eb1c6b0e8e07eabd1aafe220bcf18c30"
+  },
+  "latencyMs": 96,
+  "error": null
+}

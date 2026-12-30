@@ -1,0 +1,46 @@
+{
+  "slug": "llm7-deepseek41-nokey",
+  "base": "https://api.llm7.io/v1",
+  "model": "deepseek-v4.1-flash",
+  "keyEnv": "NO_KEY",
+  "keyPresent": false,
+  "startedAt": "2026-12-28T06:50:35.402Z",
+  "stages": {
+    "chat": {
+      "status": 401,
+      "latencyMs": 221,
+      "isSSE": false,
+      "done": false,
+      "finish": null,
+      "content": "",
+      "reasoningChars": 0,
+      "usage": null,
+      "errors": [],
+      "error": null,
+      "firstLine": ""
+    },
+    "tools": {
+      "status": 401,
+      "nonstreamOk": false,
+      "ok": false,
+      "toolCalls": [],
+      "finish": null,
+      "stream": {
+        "status": 401,
+        "ok": false,
+        "toolCalls": [],
+        "finish": null,
+        "done": false,
+        "errors": [],
+        "error": null,
+        "latencyMs": 96
+      },
+      "contentPreview": "\"\"",
+      "streamFallback": false,
+      "streamErrors": [],
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-28T06:50:36.100Z",
+  "updatedAt": "2026-12-28T06:50:36.100Z"
+}

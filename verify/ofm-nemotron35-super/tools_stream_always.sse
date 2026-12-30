@@ -1,0 +1,12 @@
+data: {"id":"chatcmpl-7192b83c420c9821","object":"chat.completion.chunk","created":1798441040,"model":"nemotron-3.5-super-vl-free","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-7192b83c420c9821","object":"chat.completion.chunk","created":1798441040,"model":"nemotron-3.5-super-vl-free","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"call-d8842d0d-7220-4d04-94a7-ddf4c7d7289b","type":"function","function":{"name":"get_weather","arguments":""}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-7192b83c420c9821","object":"chat.completion.chunk","created":1798441040,"model":"nemotron-3.5-super-vl-free","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\"city\":\"Paris\"}"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-7192b83c420c9821","object":"chat.completion.chunk","created":1798441040,"model":"nemotron-3.5-super-vl-free","choices":[],"usage":{"prompt_tokens":4627,"completion_tokens":35,"total_tokens":4662,"prompt_tokens_details":{"cached_tokens":4336},"completion_tokens_details":{"reasoning_tokens":0}}}
+
+data: {"id":"chatcmpl-7192b83c420c9821","object":"chat.completion.chunk","created":1798441040,"model":"nemotron-3.5-super-vl-free","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: [DONE]
+

@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-28T06:50:35.814Z",
+  "status": 401,
+  "body": {
+    "error": {
+      "message": "Missing API key.",
+      "type": "authentication_error",
+      "param": null,
+      "code": "missing_api_key"
+    }
+  }
+}

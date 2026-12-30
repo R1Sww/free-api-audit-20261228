@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-28T06:50:03.897Z",
+  "status": 200,
+  "headers": {
+    "cf-ray": "a70ea0e5db1fce9d-FRA",
+    "content-type": "text/event-stream",
+    "date": "Mon, 28 Dec 2026 06:50:03 GMT",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "via": "1.1 Caddy"
+  },
+  "latencyMs": 680,
+  "error": null,
+  "request": {
+    "model": "deepseek-v4.1-flash",
+    "stream": true,
+    "prompt": "Reply with exactly PONG and nothing else.",
+    "max_tokens": 1024
+  }
+}

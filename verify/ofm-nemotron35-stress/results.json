@@ -1,0 +1,424 @@
+{
+  "slug": "ofm-nemotron35-stress",
+  "base": "http://127.0.0.1:18900/v1",
+  "model": "nemotron-3.5-super-vl-free",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:49:17.868Z",
+  "stages": {
+    "stress": {
+      "n": 40,
+      "windowSecActual": 469,
+      "concurrency": 4,
+      "maxTokens": 24,
+      "statuses": {
+        "200": 38,
+        "502": 2
+      },
+      "statusCodes": {
+        "200": [
+          {
+            "atMs": 8818,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-4979794c5434519e\",\"object\":\"chat.completion\",\"created\":1798440557,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "380",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:49:26 GMT"
+            }
+          },
+          {
+            "atMs": 14554,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-41514aadfe34965b\",\"object\":\"chat.completion\",\"created\":1798440569,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:49:32 GMT"
+            }
+          },
+          {
+            "atMs": 25076,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-369f53832630225c\",\"object\":\"chat.completion\",\"created\":1798440581,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:49:42 GMT"
+            }
+          },
+          {
+            "atMs": 37020,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-589b647ef38c4bb2\",\"object\":\"chat.completion\",\"created\":1798440593,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:49:54 GMT"
+            }
+          },
+          {
+            "atMs": 49061,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-290e7db64115c2bf\",\"object\":\"chat.completion\",\"created\":1798440605,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:50:06 GMT"
+            }
+          },
+          {
+            "atMs": 61029,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-4ce0b29028a3ebb6\",\"object\":\"chat.completion\",\"created\":1798440617,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:50:18 GMT"
+            }
+          },
+          {
+            "atMs": 73014,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-880d7af3616f61ee\",\"object\":\"chat.completion\",\"created\":1798440629,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:50:30 GMT"
+            }
+          },
+          {
+            "atMs": 85022,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-8918e26af2bb5529\",\"object\":\"chat.completion\",\"created\":1798440641,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:50:42 GMT"
+            }
+          },
+          {
+            "atMs": 97028,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-a1f3595b51a91ef0\",\"object\":\"chat.completion\",\"created\":1798440653,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:50:54 GMT"
+            }
+          },
+          {
+            "atMs": 109241,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-82f89c48da52add5\",\"object\":\"chat.completion\",\"created\":1798440665,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4533,\"completion_tokens\":2,\"total_tokens\":4535,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:51:07 GMT"
+            }
+          },
+          {
+            "atMs": 121094,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-7d4e368647c5292f\",\"object\":\"chat.completion\",\"created\":1798440677,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4534,\"completion_tokens\":2,\"total_tokens\":4536,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:51:18 GMT"
+            }
+          },
+          {
+            "atMs": 133066,
+            "code": null,
+            "msg": "{\"id\":\"chatcmpl-442562df28c76ea1\",\"object\":\"chat.completion\",\"created\":1798440689,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"OK\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":4534,\"completion_tokens\":2,\"total_tokens\":4536,\"prompt_tokens_d",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "383",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:51:30 GMT"
+            }
+          }
+        ],
+        "502": [
+          {
+            "atMs": 267312,
+            "code": "TRANSPORT",
+            "msg": "our-free-model: upstream request failed: Bun worker failed before completing the response. (code=1, reason=connect)",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "193",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:53:45 GMT"
+            }
+          },
+          {
+            "atMs": 399312,
+            "code": "TRANSPORT",
+            "msg": "our-free-model: upstream request failed: Bun worker failed before completing the response. (code=1, reason=connect)",
+            "retryAfter": null,
+            "headers": {
+              "content-length": "193",
+              "content-type": "application/json",
+              "date": "Mon, 28 Dec 2026 06:55:57 GMT"
+            }
+          }
+        ]
+      },
+      "samples": [
+        {
+          "i": 0,
+          "status": 200,
+          "ms": 8818,
+          "atMs": 8818
+        },
+        {
+          "i": 1,
+          "status": 200,
+          "ms": 2553,
+          "atMs": 14554
+        },
+        {
+          "i": 2,
+          "status": 200,
+          "ms": 1076,
+          "atMs": 25076
+        },
+        {
+          "i": 3,
+          "status": 200,
+          "ms": 1020,
+          "atMs": 37020
+        },
+        {
+          "i": 4,
+          "status": 200,
+          "ms": 1059,
+          "atMs": 49061
+        },
+        {
+          "i": 5,
+          "status": 200,
+          "ms": 1028,
+          "atMs": 61029
+        },
+        {
+          "i": 6,
+          "status": 200,
+          "ms": 1013,
+          "atMs": 73014
+        },
+        {
+          "i": 7,
+          "status": 200,
+          "ms": 1021,
+          "atMs": 85022
+        },
+        {
+          "i": 8,
+          "status": 200,
+          "ms": 1028,
+          "atMs": 97029
+        },
+        {
+          "i": 9,
+          "status": 200,
+          "ms": 1240,
+          "atMs": 109241
+        },
+        {
+          "i": 10,
+          "status": 200,
+          "ms": 1092,
+          "atMs": 121094
+        },
+        {
+          "i": 11,
+          "status": 200,
+          "ms": 1066,
+          "atMs": 133066
+        },
+        {
+          "i": 12,
+          "status": 200,
+          "ms": 1005,
+          "atMs": 145005
+        },
+        {
+          "i": 13,
+          "status": 200,
+          "ms": 1065,
+          "atMs": 157065
+        },
+        {
+          "i": 14,
+          "status": 200,
+          "ms": 1063,
+          "atMs": 169063
+        },
+        {
+          "i": 15,
+          "status": 200,
+          "ms": 1203,
+          "atMs": 181204
+        },
+        {
+          "i": 16,
+          "status": 200,
+          "ms": 1692,
+          "atMs": 193691
+        },
+        {
+          "i": 17,
+          "status": 200,
+          "ms": 3641,
+          "atMs": 207641
+        },
+        {
+          "i": 18,
+          "status": 200,
+          "ms": 1064,
+          "atMs": 217067
+        },
+        {
+          "i": 19,
+          "status": 200,
+          "ms": 1016,
+          "atMs": 229016
+        },
+        {
+          "i": 20,
+          "status": 200,
+          "ms": 1008,
+          "atMs": 241007
+        },
+        {
+          "i": 22,
+          "status": 200,
+          "ms": 1122,
+          "atMs": 265106
+        },
+        {
+          "i": 21,
+          "status": 502,
+          "ms": 15329,
+          "atMs": 267312
+        },
+        {
+          "i": 23,
+          "status": 200,
+          "ms": 1040,
+          "atMs": 277023
+        },
+        {
+          "i": 24,
+          "status": 200,
+          "ms": 1076,
+          "atMs": 289061
+        },
+        {
+          "i": 25,
+          "status": 200,
+          "ms": 1001,
+          "atMs": 301000
+        },
+        {
+          "i": 26,
+          "status": 200,
+          "ms": 1030,
+          "atMs": 313016
+        },
+        {
+          "i": 27,
+          "status": 200,
+          "ms": 1652,
+          "atMs": 325636
+        },
+        {
+          "i": 28,
+          "status": 200,
+          "ms": 1146,
+          "atMs": 337132
+        },
+        {
+          "i": 29,
+          "status": 200,
+          "ms": 1068,
+          "atMs": 349053
+        },
+        {
+          "i": 30,
+          "status": 200,
+          "ms": 1010,
+          "atMs": 361009
+        },
+        {
+          "i": 31,
+          "status": 200,
+          "ms": 1338,
+          "atMs": 373323
+        },
+        {
+          "i": 33,
+          "status": 200,
+          "ms": 870,
+          "atMs": 396855
+        },
+        {
+          "i": 32,
+          "status": 502,
+          "ms": 15326,
+          "atMs": 399312
+        },
+        {
+          "i": 34,
+          "status": 200,
+          "ms": 1402,
+          "atMs": 409388
+        },
+        {
+          "i": 35,
+          "status": 200,
+          "ms": 1047,
+          "atMs": 421046
+        },
+        {
+          "i": 36,
+          "status": 200,
+          "ms": 1330,
+          "atMs": 433316
+        },
+        {
+          "i": 37,
+          "status": 200,
+          "ms": 1047,
+          "atMs": 445033
+        },
+        {
+          "i": 38,
+          "status": 200,
+          "ms": 1063,
+          "atMs": 457048
+        },
+        {
+          "i": 39,
+          "status": 200,
+          "ms": 1073,
+          "atMs": 469059
+        }
+      ]
+    }
+  },
+  "finishedAt": "2026-12-28T06:57:06.929Z",
+  "updatedAt": "2026-12-28T06:57:06.929Z"
+}

@@ -1,0 +1,22 @@
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":"The"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" user asks to reply with exactly PONG and"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" nothing else. But there's a system reminder saying"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" not to call certain tools in this session, use"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":" other declared tools. However no tools needed"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"reasoning":". Just reply PONG."},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{"content":"PONG"},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[],"usage":{"prompt_tokens":4016,"completion_tokens":48,"total_tokens":4064,"prompt_tokens_details":{"cached_tokens":256},"completion_tokens_details":{"reasoning_tokens":44}}}
+
+data: {"id":"chatcmpl-b098c6d98562b33a","object":"chat.completion.chunk","created":1798440501,"model":"deepseek-v4.1-flash-free","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: [DONE]
+

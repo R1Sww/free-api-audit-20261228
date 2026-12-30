@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-28T06:53:51.312Z",
+  "status": 401,
+  "headers": {
+    "cf-ray": "a70ea6760f64dcb8-FRA",
+    "content-length": "191",
+    "content-type": "application/json",
+    "date": "Mon, 28 Dec 2026 06:53:50 GMT",
+    "server": "cloudflare",
+    "x-request-id": "39231b4708127c20a55fe79b227a5db8"
+  },
+  "latencyMs": 244,
+  "error": null,
+  "request": {
+    "model": "deepseek-v4.1-flash",
+    "stream": true,
+    "prompt": "Reply with exactly PONG and nothing else.",
+    "max_tokens": 1024
+  }
+}

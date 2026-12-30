@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-28T06:59:05.545Z",
+  "headers": {
+    "content-length": "401",
+    "content-type": "application/json",
+    "date": "Mon, 28 Dec 2026 06:59:05 GMT"
+  },
+  "targetTokensApprox": 1000000,
+  "chars": 3399997,
+  "status": 200,
+  "latencyMs": 92550,
+  "found": true,
+  "done": "stop",
+  "content": "CHERRY-QUARTZ-4291",
+  "reasoningPreview": "",
+  "errorPreview": "{\"id\":\"chatcmpl-d6ec894cc4e865f7\",\"object\":\"chat.completion\",\"created\":1798441053,\"model\":\"nemotron-3.5-super-vl-free\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"CHERRY-QUARTZ-4291\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":999251,\"completion_tokens\":13,\"total_tokens\":999264,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}",
+  "usage": {
+    "prompt_tokens": 999251,
+    "completion_tokens": 13,
+    "total_tokens": 999264,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

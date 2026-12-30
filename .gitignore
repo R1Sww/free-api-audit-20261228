@@ -1,0 +1,11 @@
+work/
+node_modules/
+*.bak
+*.bak-*
+*.log
+!verify/**/*.log
+!verify/**/*.txt
+!verify/**/*.json
+!verify/**/*.sse
+.env
+.env.*

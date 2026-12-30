@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Mon, 28 Dec 2026 06:50:27 GMT
+Content-Type: application/json
+Content-Length: 67859
+Connection: keep-alive
+Server: cloudflare
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cache-control: public, max-age=60, s-maxage=120, must-revalidate
+etag: "199bbc31e21291cc34aa2d35a11f72d58a4c0dec196d0643efe5c11aac206b8e"
+vary: Origin
+x-request-id: ed49b8315faf39327ca07f71678c5395
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, OPTIONS
+Access-Control-Allow-Headers: If-None-Match, Content-Type
+Access-Control-Max-Age: 86400
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Hz%2FDXl1okjSsmEqUh11exEMRYfZBmIUf4pJLceVodX8lKCRVVedW28epMbgvl46CrOlvu1R%2FgMPOoyuwJmU%2BV2VEFIK0gTIGcjOG9vZ83E7K8C6phyl0%2FdWt5%2F73VQ%3D%3D"}]}
+CF-RAY: a70ea183de2e5010-FRA
+alt-svc: h3=":443"; ma=86400
+

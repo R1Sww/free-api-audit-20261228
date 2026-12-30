@@ -1,0 +1,29 @@
+{
+  "slug": "ofm-nemotron35-1m-plus",
+  "base": "http://127.0.0.1:18900/v1",
+  "model": "nemotron-3.5-super-vl-free",
+  "keyEnv": "TARGET_API_KEY",
+  "keyPresent": true,
+  "startedAt": "2026-12-28T06:59:33.469Z",
+  "stages": {
+    "long": {
+      "attempts": [
+        {
+          "targetTokensApprox": 1015000,
+          "chars": 3449997,
+          "status": 400,
+          "latencyMs": 3310,
+          "found": false,
+          "done": null,
+          "content": "\"\"",
+          "reasoningPreview": "",
+          "errorPreview": "{\"error\":{\"message\":\"Upstream request failed: [400] This model's maximum context length is 1000000 tokens. However, your messages resulted in 1013995 tokens. Please reduce the length of the messages.\",\"type\":\"invalid_request_error\",\"code\":\"CLIENT_ERROR\",\"param\":null}}",
+          "usage": null
+        }
+      ],
+      "passed": null
+    }
+  },
+  "finishedAt": "2026-12-28T06:59:36.786Z",
+  "updatedAt": "2026-12-28T06:59:36.786Z"
+}
