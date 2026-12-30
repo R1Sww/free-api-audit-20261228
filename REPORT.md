@@ -106,7 +106,7 @@
 
 ## 7. Безопасность и секреты
 
-- В `configs/opencode.json` ключи только в виде `{env:OFM_FORWARD_KEY}` и `{env:ZRO_API_KEY}`; в `configs/dsh-provider.patch.yml` — только имена переменных окружения.
+- В `configs/opencode.json` ключи только в виде `{env:OFM_FORWARD_KEY}` и `{env:ZRO_API_KEY}`; в `configs/dsh-ofm-snippet.yml` — только имена переменных окружения.
 - В логах `verify/` ключи не пишутся: harness `scripts/probe-openai.mjs` маскирует ключ и токены, а `work/` целиком исключён из Git.
 - `work/ofm-data/settings.json` содержит локальный `forwardKey` открытым текстом; не публиковать и не коммитить.
 - Сырые ответы с ошибками 401/429 сохранены без заголовков авторизации.
@@ -114,7 +114,7 @@
 
 ## 8. Что подключить сейчас
 
-1. **OFM standalone как основной бесплатный канал, пока свежая квота.** Запуск: `work/ofm-src`, `OFM_HOME=work/ofm-data`, `npm run start:standalone -- --port 18900 --no-refresh`. Ключ берётся из `work/ofm-data/settings.json` (`forwardKey`) в переменную `OFM_FORWARD_KEY`. Готовый конфиг — `configs/opencode.json`; для DSH — `configs/dsh-provider.patch.yml` и инструкция `configs/DSH.md`. Модель по умолчанию `ofm-local/nemotron-3.5-super-vl-free` (контекст 1 000 000).
+1. **OFM standalone как основной бесплатный канал, пока свежая квота.** Запуск: `work/ofm-src`, `OFM_HOME=work/ofm-data`, `npm run start:standalone -- --port 18900 --no-refresh`. Ключ берётся из `work/ofm-data/settings.json` (`forwardKey`) в переменную `OFM_FORWARD_KEY`. Готовый конфиг — `configs/opencode.json`; для DSH — фрагмент `configs/dsh-ofm-snippet.yml` и инструкция `configs/DSH.md`. Модель по умолчанию `ofm-local/nemotron-3.5-super-vl-free` (контекст 1 000 000).
 2. **Zro как fallback на 256K.** Провайдер уже есть в глобальном конфиге OpenCode (`zro/deepseek-v4.1-flash`); в `configs/opencode.json` он описан с ключом из `{env:ZRO_API_KEY}` и честным лимитом 256 000.
 3. **Vyce AI** — подключать только после того, как заведёте обычный бесплатный аккаунт и проверите `tools` и 1M-иглу самостоятельно; дневной лимит 1 млн токенов учитывать в ротации.
 4. **Puter** — не подключать без локального моста и проверки: бесплатный OpenAI-совместимый эндпоинт закрыт (`402 subscription_required`).
